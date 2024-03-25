@@ -1,4 +1,6 @@
 # Yahoo Finance prediction
+<img width="792" alt="image" src="https://github.com/akshayavaradu/yahoo-finance-prediction/assets/132922913/1ce1ba41-07b2-4574-ba7a-d20648eb2a3e">
+
 ## Aim:
 1. To predict the stock price of Google for the next 12 months using 3 Univariate time series models (ARIMA, Exponential smoothing and Prophet)  and multivariate time series model(for multivariate, used TSLA ticker as the counter variable) and evaluate which model performs better
 2. Use an API to show the final results and make a streamlit app out of it
